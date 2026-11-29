@@ -1,4 +1,4 @@
-# A-Frame Street Scene
+# A-Frame Street Scene — PRO-C148
 
 A 3D street vignette with a bench, street segments, lamp, cat and character models. A-Frame loads local glTF assets and applies camera controls, point lighting and ambient light. Use WASD and mouse look to inspect the scene.
 
